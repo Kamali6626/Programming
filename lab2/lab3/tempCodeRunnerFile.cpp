@@ -1,0 +1,2 @@
+printCharacters('char');
+    //  printCharacters(char');
